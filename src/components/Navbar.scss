@@ -146,7 +146,7 @@
   .mobile-toggle { display: block; }
   .mobile-menu { display: flex; }
 
-  .nav-container {
+  .navbar.menu-open .nav-container {
     margin-bottom: 10px;
   }
 }

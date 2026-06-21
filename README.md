@@ -7,88 +7,63 @@
   <img src="https://img.shields.io/badge/Sass-SCSS-%23cc6699?style=for-the-badge&logo=sass&logoColor=white" alt="SCSS" />
 </p>
 
-<h1 align="center">Andrea D'Auria — Portfolio</h1>
+# Andrea D'Auria — Portfolio
 
-<p align="center">
-  A modern, animated developer portfolio built with <strong>Vue 3</strong> + <strong>Vite</strong>, featuring a modular component architecture, SCSS design system, and an interactive memory card game.
-</p>
+My personal developer portfolio. Built with Vue 3 and Vite, styled with SCSS, and deployed to GitHub Pages.
 
-<p align="center">
-  <a href="https://andreadau.github.io/portfolio/" target="_blank">andreadau.github.io/portfolio</a>
-</p>
+**[Live site](https://andreadau.github.io/portfolio/)**
 
 ---
 
-## ✨ Features
+## What's in it
 
-- **Animated Hero** — Typewriter effect cycling through developer taglines
-- **Scroll Animations** — Intersection Observer–powered fade-in transitions
-- **Frosted Glass Navbar** — `backdrop-filter` blur that adapts on scroll
-- **Interactive Memory Game** — 3D card-flip minigame with timer and move counter
-- **Floating Particles** — CSS-only animated background particles
-- **Fully Responsive** — Mobile-first design with breakpoint-specific layouts
-- **Dark Theme** — Custom design tokens via SCSS variables
+- Typewriter animation in the hero section
+- Scroll-triggered fade-ins (Intersection Observer, no library)
+- Frosted glass navbar with blur that adapts on scroll
+- A memory card game because why not
+- Floating CSS particles in the background
+- Dark theme with a custom SCSS design system
+- Mobile responsive throughout
 
-## 🛠 Tech Stack
+## Stack
 
-| Layer | Technology |
-|-------|-----------|
+| | |
+|---|---|
 | Framework | Vue 3.4 (Composition API) |
-| Build Tool | Vite 5.1 |
-| Styling | SCSS with scoped component styles |
-| Architecture | Composables + data layer separation |
-| Deployment | GitHub Pages via GitHub Actions |
+| Build | Vite 5.1 |
+| Styles | SCSS, scoped per component |
+| Architecture | Composables + separate data layer |
+| Hosting | GitHub Pages via GitHub Actions |
 
-## 📂 Project Structure
+## Structure
 
 ```
 src/
-├── components/          # 10 scoped Vue components + .scss pairs
+├── components/          # Vue components + matching .scss files
 ├── composables/         # useScrollState, useTypewriter, useObserve
-├── data/                # Static portfolio data (links, experience, skills, etc.)
+├── data/                # Portfolio content (experience, skills, etc.)
 ├── styles/              # Shared SCSS: variables, base, animations
-├── App.vue              # Thin orchestrator component
+├── App.vue              # Imports and renders all sections
 └── main.js              # Entry point
 ```
 
-## 🚀 Getting Started
+## Run it locally
 
 ```bash
-# Install dependencies
 npm install
-
-# Start dev server (hot reload)
-npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
+npm run dev       # dev server with hot reload
+npm run build     # production build to dist/
+npm run preview   # preview the production build
 ```
 
-## 🌐 Deployment
+## Deployment
 
-Automatically deployed to GitHub Pages on every push to `main` via GitHub Actions.
+Pushes to `main` auto-deploy via GitHub Actions → GitHub Pages.
 
-- **URL:** [andreadau.github.io/portfolio](https://andreadau.github.io/portfolio/)
-- **Base path:** `/portfolio/`
-- **Workflow:** `.github/workflows/deploy.yml`
-
-## 🎮 The Memory Game
-
-Because every portfolio needs a little fun:
-
-- 8 pairs of tech-themed emoji cards
-- 3D CSS flip animations
-- Move counter + live timer
-- Contextual win messages based on performance
-- Full reset & shuffle on replay
-
-> *"Still deciding whether to contact me? Test your memory in the meantime."*
+The workflow lives in `.github/workflows/deploy.yml` and the base path is set to `/portfolio/` in `vite.config.js`.
 
 ---
 
 <p align="center">
-  Built with ☕ and <code>git push --force</code> (just kidding)
+ Built with coffee and <code>git push --force</code> (just kidding)
 </p>

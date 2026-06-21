@@ -1,5 +1,5 @@
 <template>
-  <nav class="navbar" :class="{ scrolled: isScrolled }">
+  <nav class="navbar" :class="{ scrolled: isScrolled, 'menu-open': mobileOpen }">
     <div class="nav-container">
       <a href="#hero" class="logo" @click.prevent="scrollTo('hero')">
         <span class="logo-bracket">&lt;</span>AD<span class="logo-bracket">/&gt;</span>
