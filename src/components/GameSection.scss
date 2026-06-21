@@ -1,0 +1,266 @@
+@use '@/styles/variables' as *;
+
+.game-wrapper {
+  max-width: 520px;
+  margin: 0 auto;
+  position: relative;
+}
+
+// =================== STATS BAR ===================
+.game-stats {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+  padding: 0.8rem 1.5rem;
+  background: $bg-card;
+  border: 1px solid $border;
+  border-radius: $radius;
+}
+
+.game-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+}
+
+.game-stat-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: $text-muted;
+}
+
+.game-stat-value {
+  font-family: $mono;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: $text;
+}
+
+.game-reset-btn {
+  background: none;
+  border: 1px solid $border;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: $text-muted;
+  transition: all 0.25s ease;
+  margin-left: auto;
+
+  &:hover {
+    color: $accent;
+    border-color: $accent;
+    transform: rotate(180deg);
+  }
+}
+
+// =================== CARD GRID ===================
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.75rem;
+}
+
+.game-card {
+  aspect-ratio: 1;
+  cursor: pointer;
+  perspective: 600px;
+
+  &.matched .card-front {
+    background: rgba($accent, 0.12);
+    border-color: rgba($accent, 0.5);
+    box-shadow: 0 0 16px rgba($accent, 0.15);
+  }
+
+  &.shake .card-inner {
+    animation: cardShake 0.4s ease;
+  }
+}
+
+.card-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.game-card.flipped .card-inner {
+  transform: rotateY(180deg);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  inset: 0;
+  border-radius: $radius;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border: 1px solid $border;
+  transition: background 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+.card-back {
+  background: $bg-card;
+  z-index: 2;
+
+  &:hover {
+    background: $bg-card-hover;
+    border-color: rgba($accent, 0.3);
+  }
+}
+
+.card-logo {
+  font-family: $mono;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: $text-muted;
+  opacity: 0.5;
+}
+
+.card-front {
+  background: $bg-card;
+  transform: rotateY(180deg);
+}
+
+.card-symbol {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+// =================== WIN OVERLAY ===================
+.game-win {
+  position: absolute;
+  inset: 0;
+  top: -60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+
+.win-content {
+  text-align: center;
+  background: rgba($bg, 0.92);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba($accent, 0.3);
+  border-radius: $radius;
+  padding: 2.5rem 3rem;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.win-emoji {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.win-content {
+  h3 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 0.3rem;
+  }
+
+  p {
+    color: $text-muted;
+    font-size: 0.95rem;
+  }
+}
+
+.win-sub {
+  font-style: italic;
+  margin-top: 0.3rem;
+  margin-bottom: 1.2rem !important;
+  font-size: 0.85rem !important;
+}
+
+.btn-play-again {
+  background: $accent-gradient;
+  color: #fff;
+  border: none;
+  padding: 0.7rem 2rem;
+  border-radius: 50px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba($accent, 0.35);
+  }
+}
+
+// =================== ANIMATIONS ===================
+@keyframes cardShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-4px); }
+  40% { transform: translateX(4px); }
+  60% { transform: translateX(-3px); }
+  80% { transform: translateX(3px); }
+}
+
+// =================== RESPONSIVE ===================
+@media (max-width: $bp-tablet) {
+  .game-grid {
+    gap: 0.5rem;
+  }
+
+  .game-stats {
+    gap: 1.2rem;
+    padding: 0.6rem 1rem;
+  }
+
+  .card-symbol {
+    font-size: 1.6rem;
+  }
+
+  .card-logo {
+    font-size: 1rem;
+  }
+
+  .win-content {
+    padding: 2rem;
+    margin: 0 1rem;
+  }
+}
+
+@media (max-width: $bp-mobile) {
+  .game-wrapper {
+    max-width: 100%;
+  }
+
+  .game-grid {
+    gap: 0.4rem;
+  }
+
+  .game-stats {
+    gap: 0.8rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .game-reset-btn {
+    margin-left: 0;
+  }
+
+  .card-symbol {
+    font-size: 1.3rem;
+  }
+
+  .card-logo {
+    font-size: 0.85rem;
+  }
+}

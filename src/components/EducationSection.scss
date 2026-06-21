@@ -1,0 +1,56 @@
+@use '@/styles/variables' as *;
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.education-card {
+  background: $bg-card;
+  border: 1px solid $border;
+  border-radius: $radius;
+  padding: 1.8rem;
+  transition: all 0.35s ease;
+
+  &:hover {
+    border-color: rgba($accent, 0.3);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  }
+
+  h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+  }
+}
+
+.education-type {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: $accent;
+  margin-bottom: 0.8rem;
+}
+
+.education-institution {
+  color: $text-muted;
+  font-size: 0.95rem;
+}
+
+.education-location {
+  color: $text-muted;
+  font-size: 0.85rem;
+  margin-top: 0.2rem;
+}
+
+@media (max-width: $bp-tablet) {
+  .education-grid {
+    grid-template-columns: 1fr;
+  }
+}

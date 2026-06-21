@@ -1,0 +1,67 @@
+// =================== TRANSITION CLASSES ===================
+.fade-up-enter-active {
+  animation: fadeInUp 0.8s ease both;
+}
+
+// =================== INTERSECTION OBSERVER ===================
+.observe-hidden {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade-in-section {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+// =================== SLIDE DOWN (mobile menu) ===================
+.slide-down-enter-active,
+.slide-down-leave-active {
+  transition: all 0.3s ease;
+}
+
+.slide-down-enter-from,
+.slide-down-leave-to {
+  opacity: 0;
+  transform: translateY(-10px);
+}
+
+// =================== KEYFRAMES ===================
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes blink {
+  50% { opacity: 0; }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0); }
+  25% { transform: translateY(-80px) translateX(30px); }
+  50% { transform: translateY(-30px) translateX(-20px); }
+  75% { transform: translateY(-100px) translateX(15px); }
+}
+
+@keyframes scroll-wheel {
+  0% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(10px); }
+}
