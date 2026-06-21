@@ -113,7 +113,7 @@ const formattedTime = computed(() => {
 
 const winMessage = computed(() => {
   if (moves.value <= 10) return 'Photographic memory? Impressive.'
-  if (moves.value <= 16) return 'Sharp mind — just like a good engineer!'
+  if (moves.value <= 16) return 'Sharp mind, just like a good engineer!'
   if (moves.value <= 24) return 'Not bad! A bit of practice and you\'ll ace it.'
   return 'Hey, at least you had fun, right?'
 })

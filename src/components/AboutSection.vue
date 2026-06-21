@@ -10,8 +10,8 @@
             scalable web applications across banking, fashion, retail, and SaaS environments.
           </p>
           <p>
-            Strong across the stack — TypeScript, Node.js, and PHP on the back end,
-            Vue.js, Nuxt.js, Next.js, and React on the front end — with hands-on
+            Strong across the stack: TypeScript, Node.js, and PHP on the back end,
+            Vue.js, Nuxt.js, Next.js, and React on the front end, with hands-on
             AWS cloud and CI/CD delivery, focused on performance, maintainability,
             and clean cloud-native architecture.
           </p>
