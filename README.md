@@ -7,7 +7,7 @@
   <img src="https://img.shields.io/badge/Sass-SCSS-%23cc6699?style=for-the-badge&logo=sass&logoColor=white" alt="SCSS" />
 </p>
 
-# Andrea D'Auria — Portfolio
+# Andrea D'Auria - Portfolio
 
 My personal developer portfolio. Built with Vue 3 and Vite, styled with SCSS, and deployed to GitHub Pages.
 
@@ -17,12 +17,11 @@ My personal developer portfolio. Built with Vue 3 and Vite, styled with SCSS, an
 
 ## What's in it
 
-- Typewriter animation in the hero section
-- Scroll-triggered fade-ins (Intersection Observer, no library)
-- Frosted glass navbar with blur that adapts on scroll
-- A memory card game because why not
-- Floating CSS particles in the background
-- Dark theme with a custom SCSS design system
+- A fake terminal (`andrea_os`) as the whole site, type commands or click the quick-command chips
+- A "simple view" toggle for anyone who'd rather just read a normal page
+- EN/IT language switching
+- A tiny rule-based responder for non-command input (say hi, ask a question - no real AI, no API cost)
+- A handful of terminal easter eggs (`sudo hire-me`, `neofetch`, `vim`, ...)
 - Mobile responsive throughout
 
 ## Stack
@@ -39,11 +38,11 @@ My personal developer portfolio. Built with Vue 3 and Vite, styled with SCSS, an
 
 ```
 src/
-├── components/          # Vue components + matching .scss files
-├── composables/         # useScrollState, useTypewriter, useObserve
-├── data/                # Portfolio content (experience, skills, etc.)
-├── styles/              # Shared SCSS: variables, base, animations
-├── App.vue              # Imports and renders all sections
+├── components/          # TerminalOS.vue + matching .scss file
+├── composables/         # useTerminalOS - terminal state & command logic
+├── data/                # terminalOS.js - EN/IT content, skills
+├── styles/              # Shared SCSS: base reset
+├── App.vue              # Renders TerminalOS
 └── main.js              # Entry point
 ```
 
