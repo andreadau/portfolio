@@ -21,7 +21,7 @@ export const DICT = {
         'Contribute to AWS-based architectures and automated CI/CD pipelines, ensuring secure, stable and maintainable production environments.',
         'Built a custom orchestration layer connecting issue tracking and source control, coordinating specialised AI agents across the development and project management workflow.',
         'Evaluate agentic frameworks, orchestration patterns and LLM options for internal and client adoption, focusing on reliability and predictable token costs.' ] },
-      { period: '2021–25', role: 'Technical Services Software Engineer', company: 'Verada AI (formerly Fanplayr)', meta: 'milan · hybrid · promoted from Jr. Integration Engineer', bullets: [
+      { period: '2021–25', role: 'Integration Engineer', company: 'Verada AI (formerly Fanplayr)', meta: 'milan · hybrid · promoted from Jr. Integration Engineer', bullets: [
         'Delivered integrations and custom development for 100+ enterprise and individual clients worldwide, owning the technical relationship end to end, from implementation to ongoing support.',
         'Built the product front end with Vue.js, Nuxt.js and SASS, plus dynamic web applications and services with Next.js and Node.js.',
         'Engineered SaaS solutions and cloud-based analytics systems, with SQL and BigQuery analysis feeding internal data insights.',
@@ -74,7 +74,7 @@ export const DICT = {
         'Contributo ad architetture su AWS e pipeline CI/CD automatizzate, per ambienti di produzione sicuri, stabili e manutenibili.',
         'Realizzato un orchestration layer su misura che collega issue tracking e controllo versione, coordinando agenti AI specializzati lungo il flusso di sviluppo e di project management.',
         'Valutazione di framework agentici, pattern di orchestrazione e modelli LLM per l’adozione interna e dei clienti, con attenzione ad affidabilità e costi dei token prevedibili.' ] },
-      { period: '2021–25', role: 'Technical Services Software Engineer', company: 'Verada AI (ex Fanplayr)', meta: 'milano · ibrido · promosso da Jr. Integration Engineer', bullets: [
+      { period: '2021–25', role: 'Integration Engineer', company: 'Verada AI (ex Fanplayr)', meta: 'milano · ibrido · promosso da Jr. Integration Engineer', bullets: [
         'Integrazioni e sviluppi su misura per oltre 100 clienti enterprise e privati in tutto il mondo, gestendo in prima persona il rapporto tecnico, dall’implementazione al supporto continuativo.',
         'Sviluppo del front end del prodotto con Vue.js, Nuxt.js e SASS, oltre ad applicazioni web e servizi con Next.js e Node.js.',
         'Progettazione di soluzioni SaaS e sistemi di analytics in cloud, con analisi su SQL e BigQuery per gli insight interni.',
