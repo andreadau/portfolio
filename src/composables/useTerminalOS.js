@@ -18,7 +18,7 @@ const EGG = {
   hireMe: '[sudo] password for visitor: ********\npermission granted, forwarding to dauriaandrea99@gmail.com ✓\n(seriously though: ./contact.sh)',
   rmrf: 'nice try. this career is version-controlled, nothing gets deleted.',
   vim: 'entering vim... to exit: press ESC, type :q! and hit Enter.\nif you already knew that, we should definitely talk.',
-  neofetch: 'OS: andrea_os v2.0 (human)\nHost: Milan, Italy\nKernel: full-stack 4.0+\nShell: TypeScript / Vue / Node / PHP\nUptime: 4+ years\nPackages: 15+ technologies (npm, composer)',
+  neofetch: 'OS: andrea_os v2.0 (human)\nHost: Milan, Italy\nKernel: full-stack 4.0+\nShell: TypeScript / Vue / Node / PHP\nUptime: 5+ years\nPackages: 15+ technologies (npm, composer)',
 }
 
 // Not a real AI, just a free, rule-based responder so non-dev visitors

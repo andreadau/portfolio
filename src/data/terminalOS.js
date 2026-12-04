@@ -1,34 +1,35 @@
 // =================== TERMINAL OS CONTENT ===================
 export const DICT = {
   en: {
-    tagline: 'full-stack software engineer · milan, italy · uptime: 4+ yrs',
+    tagline: 'full-stack software engineer · milan, italy · uptime: 5+ yrs',
     intro: 'Welcome. This portfolio is a terminal: click a command below, or type one. Prefer a normal page? Hit "simple view" top-right.',
     role: 'Full-Stack Software Engineer',
-    bio1: 'Full-Stack Software Engineer with 4+ years designing, developing and deploying scalable web applications across banking, fashion, retail, and SaaS environments.',
-    bio2: 'Strong across the stack: TypeScript, Node.js and PHP on the back end; Vue, Nuxt, Next.js and React on the front end, with hands-on AWS cloud and CI/CD delivery.',
+    bio1: 'Full-Stack Software Engineer with 5+ years designing, building and deploying scalable web applications for banking, fashion, retail and SaaS clients.',
+    bio2: 'TypeScript, Node.js and PHP on the back end; Vue, Nuxt, Next.js and React on the front end, with hands-on AWS and CI/CD. Lately building AI-driven workflows, from LLM integrations to multi-agent orchestration, that automate parts of development and project management.',
     statYears: 'years experience', statClients: 'clients served', statTech: 'technologies',
     native: 'Native',
-    akaRoles: ['Full-Stack Software Engineer', 'Vue.js & Node.js Developer', 'Cloud-Native Builder', 'Clean Architecture Advocate'],
+    akaRoles: ['Full-Stack Software Engineer', 'AI & Workflow Automation Builder', 'Vue.js & Node.js Developer', 'Cloud-Native Builder'],
     projects: [
       { name: 'lumens/', stack: 'vue · e-commerce', url: 'https://github.com/andreadau/Lumens', linkLabel: 'source', desc: 'Luxury jewelry e-commerce: full storefront and catalog experience.' },
       { name: 'telegram-tag-checker/', stack: 'automation', url: 'https://github.com/andreadau/Telegram-Tag-Checker', linkLabel: 'source', desc: 'Telegram tag & private-message checker.' },
       { name: 'portfolio/', stack: 'this site', url: 'https://github.com/andreadau/portfolio', linkLabel: 'source', desc: 'The terminal you are typing in right now.' },
     ],
     jobs: [
-      { period: '2025 →', role: 'Web Developer', company: 'Vegan Solutions', meta: 'milan · hybrid', bullets: [
-        'Build and maintain complex full-stack platforms for major banking, fashion, and retail clients, delivering robust back-end systems in PHP, Node.js, and TypeScript.',
-        'Engineer responsive, accessible interfaces with Vue.js, Next.js, and WordPress, applying component-based architecture and cross-device optimization.',
-        'Contribute to AWS cloud architecture and automated CI/CD pipelines, ensuring secure, scalable, and maintainable production environments.',
-        'Drive architectural discussions, performance audits, and internal knowledge-sharing initiatives.' ] },
-      { period: '2021–25', role: 'Technical Services Software Engineer', company: 'Fanplayr', meta: 'promoted from Jr. Integration Engineer', bullets: [
-        'Delivered technical services and integration support to 100+ enterprise and individual clients, resolving complex challenges through cross-functional collaboration.',
-        'Built front-end interfaces with Vue.js and SASS and developed dynamic web applications with Next.js and Node.js.',
-        'Developed SaaS solutions and cloud-based analytics systems; applied sales engineering and technical consultancy across diverse platforms.',
-        'Created data-driven marketing tools extracting, processing, and visualising data for actionable insights and efficient campaigns.' ] },
+      { period: '2025 →', role: 'Web Developer', company: 'Vegan Solutions', meta: 'milan · hybrid · currently remote', bullets: [
+        'Develop and maintain complex digital platforms for major banking, fashion and retail clients, working across back end and front end with PHP, Node.js, TypeScript, Vue.js, Next.js and WordPress.',
+        'Build responsive, accessible interfaces with a component-based architecture and cross-device load-time optimization.',
+        'Contribute to AWS-based architectures and automated CI/CD pipelines, ensuring secure, stable and maintainable production environments.',
+        'Built a custom orchestration layer connecting issue tracking and source control, coordinating specialised AI agents across the development and project management workflow.',
+        'Evaluate agentic frameworks, orchestration patterns and LLM options for internal and client adoption, focusing on reliability and predictable token costs.' ] },
+      { period: '2021–25', role: 'Technical Services Software Engineer', company: 'Verada AI (formerly Fanplayr)', meta: 'milan · hybrid · promoted from Jr. Integration Engineer', bullets: [
+        'Delivered integrations and custom development for 100+ enterprise and individual clients worldwide, owning the technical relationship end to end, from implementation to ongoing support.',
+        'Built the product front end with Vue.js, Nuxt.js and SASS, plus dynamic web applications and services with Next.js and Node.js.',
+        'Engineered SaaS solutions and cloud-based analytics systems, with SQL and BigQuery analysis feeding internal data insights.',
+        'Developed marketing and analytics tooling across Magento, Salesforce and VTEX, integrating via REST APIs and ESPs.' ] },
     ],
     education: [
       { title: 'Full-Stack Web Developer', type: 'Certification', institution: 'Boolean Careers' },
-      { title: 'Diploma - Applied Sciences', type: 'Education', institution: 'Liceo Scientifico G. Marconi', location: 'Foligno, Italy' },
+      { title: 'High School Diploma - Applied Sciences', type: 'Education', institution: 'Liceo Scientifico G. Marconi', location: 'Foligno, Italy · 2020' },
     ],
     contactIntro: "I'm always open to new opportunities, collaborations, and interesting conversations. Whether you have a question or just want to say hi, feel free to reach out!",
     contactHead: '# open to new opportunities, reach out anytime',
@@ -49,38 +50,39 @@ export const DICT = {
     ],
     guiExp: 'Experience', guiProjects: 'Projects', guiSkills: 'Skills', guiContact: 'Contact', guiCv: 'Download CV', modeGui: 'simple view', modeTerm: 'terminal view',
     placeholder: 'type a command… (try "help")',
-    statusUptime: 'uptime 4+ yrs', statusHint: '↑ recalls previous command',
+    statusUptime: 'uptime 5+ yrs', statusHint: '↑ recalls previous command',
     langSet: 'language set to english 🇬🇧',
   },
   it: {
-    tagline: 'full-stack software engineer · milano, italia · uptime: 4+ anni',
+    tagline: 'full-stack software engineer · milano, italia · uptime: 5+ anni',
     intro: 'Benvenutə. Questo portfolio è un terminale: clicca un comando qui sotto, o scrivilo. Preferisci una pagina normale? Premi "vista semplice" in alto a destra.',
     role: 'Full-Stack Software Engineer',
-    bio1: 'Full-Stack Software Engineer con 4+ anni di esperienza nella progettazione, sviluppo e deploy di applicazioni web scalabili in ambito banking, fashion, retail e SaaS.',
-    bio2: 'Solido su tutto lo stack: TypeScript, Node.js e PHP lato back-end; Vue, Nuxt, Next.js e React lato front-end, con esperienza diretta su cloud AWS e CI/CD.',
+    bio1: 'Full-Stack Software Engineer con oltre 5 anni di esperienza nella progettazione, nello sviluppo e nel rilascio di applicazioni web scalabili per clienti banking, moda, retail e SaaS.',
+    bio2: 'TypeScript, Node.js e PHP sul back end; Vue, Nuxt, Next.js e React sul front end, con esperienza diretta su AWS e CI/CD. Negli ultimi tempi realizzo workflow basati sull’AI, dalle integrazioni LLM all’orchestrazione multi-agente, che automatizzano parti dello sviluppo e del project management.',
     statYears: 'anni di esperienza', statClients: 'clienti seguiti', statTech: 'tecnologie',
     native: 'Madrelingua',
-    akaRoles: ['Full-Stack Software Engineer', 'Sviluppatore Vue.js & Node.js', 'Costruttore Cloud-Native', 'Sostenitore della Clean Architecture'],
+    akaRoles: ['Full-Stack Software Engineer', 'Costruttore di workflow AI', 'Sviluppatore Vue.js & Node.js', 'Costruttore Cloud-Native'],
     projects: [
       { name: 'lumens/', stack: 'vue · e-commerce', url: 'https://github.com/andreadau/Lumens', linkLabel: 'codice', desc: 'E-commerce di gioielleria di lusso: storefront e catalogo completi.' },
       { name: 'telegram-tag-checker/', stack: 'automazione', url: 'https://github.com/andreadau/Telegram-Tag-Checker', linkLabel: 'codice', desc: 'Checker di tag e messaggi privati per Telegram.' },
       { name: 'portfolio/', stack: 'questo sito', url: 'https://github.com/andreadau/portfolio', linkLabel: 'codice', desc: 'Il terminale in cui stai scrivendo adesso.' },
     ],
     jobs: [
-      { period: '2025 →', role: 'Web Developer', company: 'Vegan Solutions', meta: 'milano · ibrido', bullets: [
-        'Sviluppo e manutenzione di piattaforme full-stack complesse per importanti clienti banking, fashion e retail, con back-end solidi in PHP, Node.js e TypeScript.',
-        'Interfacce responsive e accessibili con Vue.js, Next.js e WordPress, con architettura a componenti e ottimizzazione cross-device.',
-        "Contributo all'architettura cloud AWS e a pipeline CI/CD automatizzate, per ambienti di produzione sicuri, scalabili e manutenibili.",
-        'Guida di discussioni architetturali, performance audit e iniziative interne di condivisione della conoscenza.' ] },
-      { period: '2021–25', role: 'Technical Services Software Engineer', company: 'Fanplayr', meta: 'promosso da Jr. Integration Engineer', bullets: [
-        "Servizi tecnici e supporto all'integrazione per 100+ clienti enterprise e individuali, risolvendo problemi complessi tramite collaborazione cross-funzionale.",
-        'Interfacce front-end con Vue.js e SASS e sviluppo di applicazioni web dinamiche con Next.js e Node.js.',
-        'Sviluppo di soluzioni SaaS e sistemi di analytics cloud-based; sales engineering e consulenza tecnica su piattaforme diverse.',
-        'Creazione di strumenti di marketing data-driven per estrazione, elaborazione e visualizzazione dati, a supporto di insight concreti e campagne efficaci.' ] },
+      { period: '2025 →', role: 'Web Developer', company: 'Vegan Solutions', meta: 'milano · ibrido · attualmente da remoto', bullets: [
+        'Sviluppo e manutenzione di piattaforme digitali complesse per importanti clienti banking, moda e retail, sia back end sia front end, con PHP, Node.js, TypeScript, Vue.js, Next.js e WordPress.',
+        'Realizzazione di interfacce responsive e accessibili, con architettura a componenti e ottimizzazione dei tempi di caricamento su tutti i dispositivi.',
+        'Contributo ad architetture su AWS e pipeline CI/CD automatizzate, per ambienti di produzione sicuri, stabili e manutenibili.',
+        'Realizzato un orchestration layer su misura che collega issue tracking e controllo versione, coordinando agenti AI specializzati lungo il flusso di sviluppo e di project management.',
+        'Valutazione di framework agentici, pattern di orchestrazione e modelli LLM per l’adozione interna e dei clienti, con attenzione ad affidabilità e costi dei token prevedibili.' ] },
+      { period: '2021–25', role: 'Technical Services Software Engineer', company: 'Verada AI (ex Fanplayr)', meta: 'milano · ibrido · promosso da Jr. Integration Engineer', bullets: [
+        'Integrazioni e sviluppi su misura per oltre 100 clienti enterprise e privati in tutto il mondo, gestendo in prima persona il rapporto tecnico, dall’implementazione al supporto continuativo.',
+        'Sviluppo del front end del prodotto con Vue.js, Nuxt.js e SASS, oltre ad applicazioni web e servizi con Next.js e Node.js.',
+        'Progettazione di soluzioni SaaS e sistemi di analytics in cloud, con analisi su SQL e BigQuery per gli insight interni.',
+        'Sviluppo di strumenti di marketing e analytics su Magento, Salesforce e VTEX, con integrazioni tramite REST API ed ESP.' ] },
     ],
     education: [
       { title: 'Sviluppatore Full-Stack Web', type: 'Certificazione', institution: 'Boolean Careers' },
-      { title: 'Diploma - Scienze Applicate', type: 'Formazione', institution: 'Liceo Scientifico G. Marconi', location: 'Foligno, Italia' },
+      { title: 'Diploma di Liceo Scientifico - Scienze Applicate', type: 'Formazione', institution: 'Liceo Scientifico G. Marconi', location: 'Foligno, Italia · 2020' },
     ],
     contactIntro: 'Sono sempre aperto a nuove opportunità, collaborazioni e conversazioni interessanti. Che tu abbia una domanda o voglia solo salutare, scrivimi pure!',
     contactHead: '# aperto a nuove opportunità, scrivimi quando vuoi',
@@ -101,15 +103,16 @@ export const DICT = {
     ],
     guiExp: 'Esperienza', guiProjects: 'Progetti', guiSkills: 'Competenze', guiContact: 'Contatti', guiCv: 'Scarica CV', modeGui: 'vista semplice', modeTerm: 'vista terminale',
     placeholder: 'scrivi un comando… (prova "help")',
-    statusUptime: 'uptime 4+ anni', statusHint: '↑ richiama il comando precedente',
+    statusUptime: 'uptime 5+ anni', statusHint: '↑ richiama il comando precedente',
     langSet: 'lingua impostata: italiano 🇮🇹',
   },
 }
 
 export const SKILLS = [
   { label: 'languages', pct: 90, color: '#3178c6', items: 'TypeScript · JavaScript · PHP · SQL · NoSQL' },
-  { label: 'frontend ', pct: 95, color: '#42b883', items: 'Vue.js · Nuxt.js · Next.js · React.js · HTML5 · SASS' },
-  { label: 'backend  ', pct: 85, color: '#d29922', items: 'Node.js · Laravel · WordPress · REST APIs' },
-  { label: 'cloud    ', pct: 75, color: '#79c0ff', items: 'AWS · CI/CD · BigQuery · Git · NPM/Composer' },
-  { label: 'ai tools ', pct: 80, color: '#f5576c', items: 'GitHub Copilot · Cursor · Claude · ChatGPT · LLM Integration' },
+  { label: 'frontend ', pct: 95, color: '#42b883', items: 'Vue.js · Nuxt.js · Next.js · React · HTML5 · CSS3/SASS' },
+  { label: 'backend  ', pct: 85, color: '#d29922', items: 'Node.js · Laravel · REST APIs · WordPress · Magento · VTEX · Salesforce' },
+  { label: 'cloud    ', pct: 75, color: '#79c0ff', items: 'AWS · CI/CD · BigQuery · Git · npm · Composer' },
+  { label: 'ai eng   ', pct: 85, color: '#f5576c', items: 'LLM integration · multi-agent orchestration · agentic workflows' },
+  { label: 'ai tools ', pct: 80, color: '#c678dd', items: 'Claude · ChatGPT · GitHub Copilot · Cursor' },
 ]

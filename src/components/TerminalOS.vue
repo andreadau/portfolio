@@ -24,7 +24,7 @@
           <p class="gui-bio">{{ t.bio1 }}</p>
           <p class="gui-bio">{{ t.bio2 }}</p>
           <div class="gui-stats">
-            <span><b>4+</b> {{ t.statYears }}</span>
+            <span><b>5+</b> {{ t.statYears }}</span>
             <span><b>100+</b> {{ t.statClients }}</span>
             <span><b>15+</b> {{ t.statTech }}</span>
           </div>
@@ -90,7 +90,7 @@
         <div class="term-inner">
           <div class="boot-log">
             <div class="boot-line delay-1">[ 0.001s ] booting andrea_os v2.0 ..................... <span class="ok">[ OK ]</span></div>
-            <div class="boot-line delay-2">[ 0.412s ] mounting /experience (4+ years) ............ <span class="ok">[ OK ]</span></div>
+            <div class="boot-line delay-2">[ 0.412s ] mounting /experience (5+ years) ............ <span class="ok">[ OK ]</span></div>
             <div class="boot-line delay-3">[ 0.633s ] loading stack: ts, vue, node, php, aws ..... <span class="ok">[ OK ]</span></div>
             <div class="boot-line delay-4">[ 0.891s ] starting session for: <span class="visitor">{{ visitorLabel }}</span> ............ <span class="ok">[ OK ]</span></div>
           </div>
@@ -115,7 +115,7 @@
               <p class="bio">{{ t.bio1 }}</p>
               <p class="bio">{{ t.bio2 }}</p>
               <div class="gui-stats">
-                <span><b>4+</b> {{ t.statYears }}</span>
+                <span><b>5+</b> {{ t.statYears }}</span>
                 <span><b>100+</b> {{ t.statClients }}</span>
                 <span><b>15+</b> {{ t.statTech }}</span>
               </div>
